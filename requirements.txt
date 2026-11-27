@@ -1,0 +1,6 @@
+# Install inside a Python 3.9/3.10 virtualenv (Ryu breaks on 3.12+)
+# pip install "setuptools<66" wheel   (first)
+eventlet==0.30.2
+ryu==4.34
+matplotlib
+# System packages (apt): mininet openvswitch-switch iperf

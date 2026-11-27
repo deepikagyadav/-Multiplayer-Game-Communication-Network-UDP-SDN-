@@ -1,0 +1,14 @@
+pingall
+h6 iperf -s -u > /dev/null 2>&1 &
+h5 python3 game_server.py > server.log 2>&1 &
+h1 python3 game_client.py --server 10.0.0.5 --name alice --duration 45 &
+h2 python3 game_client.py --server 10.0.0.5 --name bob --duration 45 &
+h3 python3 game_client.py --server 10.0.0.5 --name carol --duration 45 &
+sh sleep 5
+h4 iperf -u -c 10.0.0.6 -b 8M -t 15
+sh sleep 5
+h4 python3 attacker.py --server 10.0.0.5 --rate 750 --size 1000 --duration 10
+sh sleep 14
+sh pkill -INT -f game_server.py
+sh sleep 2
+sh cat server.log

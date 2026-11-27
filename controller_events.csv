@@ -1,0 +1,6 @@
+time,event,detail
+1794973782.790,REGISTER,alice (10.0.0.1) admitted; players=1
+1794973789.954,REGISTER,bob (10.0.0.2) admitted; players=2
+1794973796.689,REGISTER,carol (10.0.0.3) admitted; players=3
+1794973804.301,CONGESTION_ON,bottleneck util 86%: promoting 12 game flows to queue 1
+1794973821.327,CONGESTION_OFF,bottleneck util 0%: demoting game flows

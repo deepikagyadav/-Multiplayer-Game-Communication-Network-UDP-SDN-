@@ -1,0 +1,28 @@
+[server] listening on UDP 0.0.0.0:5005
+[server] REGISTER alice from 10.0.0.1:35690 -> pid 1
+[server] alice: rx=78 lost=0 (0.0%) ooo=0 jitter=0.34 ms
+[server] REGISTER bob from 10.0.0.2:39427 -> pid 2
+[server] alice: rx=178 lost=0 (0.0%) ooo=0 jitter=0.33 ms
+[server] bob: rx=35 lost=0 (0.0%) ooo=0 jitter=0.29 ms
+[server] REGISTER carol from 10.0.0.3:37069 -> pid 3
+[server] alice: rx=278 lost=0 (0.0%) ooo=0 jitter=0.43 ms
+[server] bob: rx=135 lost=0 (0.0%) ooo=0 jitter=0.51 ms
+[server] carol: rx=0 lost=0 (0.0%) ooo=0 jitter=0.00 ms
+[server] alice: rx=378 lost=0 (0.0%) ooo=0 jitter=0.52 ms
+[server] bob: rx=235 lost=0 (0.0%) ooo=0 jitter=0.46 ms
+[server] carol: rx=100 lost=0 (0.0%) ooo=0 jitter=0.38 ms
+[server] alice: rx=400 lost=0 (0.0%) ooo=0 jitter=0.67 ms
+[server] bob: rx=335 lost=0 (0.0%) ooo=2 jitter=1.42 ms
+[server] carol: rx=200 lost=0 (0.0%) ooo=2 jitter=1.21 ms
+[server] alice: rx=400 lost=0 (0.0%) ooo=0 jitter=0.67 ms
+[server] bob: rx=400 lost=0 (0.0%) ooo=2 jitter=1.34 ms
+[server] carol: rx=301 lost=0 (0.0%) ooo=2 jitter=1.20 ms
+[server] timeout: dropping alice
+[server] bob: rx=400 lost=0 (0.0%) ooo=2 jitter=1.34 ms
+[server] carol: rx=400 lost=0 (0.0%) ooo=2 jitter=0.38 ms
+[server] timeout: dropping bob
+[server] carol: rx=400 lost=0 (0.0%) ooo=2 jitter=0.38 ms
+[server] timeout: dropping carol
+
+[server] wrote 1200 rows to server_log.csv
+[server] final summary:

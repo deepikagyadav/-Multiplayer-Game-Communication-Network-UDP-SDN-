@@ -1,0 +1,7 @@
+scenario,mode,bg_mbps,atk_mbps,duration,sent,acked,loss_pct,avg_rtt_ms,p95_rtt_ms,max_rtt_ms,jitter_ms,srv_loss_pct,srv_jitter_ms
+congestion,baseline,0.0,0.0,15,900,900,0.0,14.303,19.664,55.95,2.733,0.0,0.733
+congestion,static,0.0,0.0,15,900,900,0.0,15.287,24.003,94.28,3.463,0.0,1.153
+congestion,dynamic,0.0,0.0,15,900,900,0.0,14.41,21.894,30.52,2.493,0.0,2.293
+congestion,baseline,20.0,0.0,15,900,900,0.0,82.607,126.331,179.02,14.723,0.0,7.35
+congestion,static,20.0,0.0,15,900,900,0.0,12.677,16.733,85.83,1.703,0.0,1.433
+congestion,dynamic,20.0,0.0,15,900,900,0.0,20.53,86.883,124.23,4.677,0.0,2.34
